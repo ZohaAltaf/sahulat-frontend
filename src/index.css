@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../node_modules/flowbite-react";
+
+:root {
+  --primary-50: #eff4ff;
+  --primary-100: #dbe6fe;
+  --primary-200: #bfd3fe;
+  --primary-300: #93b8fd;
+  --primary-400: #6093fa;
+  --primary-500: #1e40af;
+  --primary-600: #1e3a8a;
+  --primary-700: #172e6e;
+  --primary-800: #112253;
+  --primary-900: #0b173a;
+}
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    background-color: #f4f6f9;
+    color: #0f172a;
+    scroll-behavior: smooth;
+  }
+
+  html[dir="rtl"] {
+    font-family: "Noto Nastaliq Urdu", "Plus Jakarta Sans", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: "Outfit", "Plus Jakarta Sans", sans-serif;
+  }
+
+  html[dir="rtl"] h1,
+  html[dir="rtl"] h2,
+  html[dir="rtl"] h3,
+  html[dir="rtl"] h4 {
+    font-family: "Noto Nastaliq Urdu", "Outfit", sans-serif;
+    line-height: 1.75;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Smooth focus visibility */
+:focus-visible {
+  outline: 2px solid #1e40af;
+  outline-offset: 2px;
+}
+
+/* Reduced motion guard */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
